@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Circuits Sud Tunisie | Djerba Elite Transfers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <img id="lightbox-img" src="" alt="Image agrandie" />
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="transfert-djerba.html">Transfert Djerba</a>
+      <a href="circuits-sud-tunisie.html" class="active">Circuits Sud</a>
+      <a href="location-voiture-djerba.html">Location Voiture</a>
+      <a href="services.html">Services</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+      <img src="logo.jpeg" alt="Djerba Elite Transfers" class="logo" />
+      <h1>Circuits Sud Tunisien</h1>
+      <p>Aventure • Désert • Culture</p>
+    </header>
+
+    <p class="note">
+      ⚠️ Découvre nos prix pour chaque service, contacte-nous sur WhatsApp.
+    </p>
+
+    <!-- Circuits -->
+    <section>
+      <div class="grid">
+        <!-- Douz -->
+        <div class="card">
+          <img
+            src="photo.jpg"
+            alt="Douz"
+            class="card-img"
+            data-description="Douz, la porte du Sahara tunisien : découvrez des dunes dorées à perte de vue, des balades à dos de chameau et l'ambiance authentique des villages sahariens."
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🏜️ Douz – Sahara</h3>
+            <p>Porte du désert, dunes et tradition</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <!-- Tataouine -->
+        <div class="card">
+          <img
+            src="t.jpg"
+            alt="Tataouine"
+            class="card-img"
+            data-description="Tataouine, terre des Ksour et des villages berbères : admirez l'architecture traditionnelle et plongez dans l'histoire et la culture du Sud tunisien."
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🏛️ Tataouine & Ksour</h3>
+            <p>Architecture berbère unique</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="jerba.jpg"
+            alt="Djerba"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+            data-description="🏝️ Djerba – Plages et Culture. Découvrez les villages pittoresques, les plages paradisiaques et l’artisanat local."
+          />
+          <div class="card-content">
+            <h3>🏝️ Djerba</h3>
+            <p>Plages, villages traditionnels et culture locale</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <!-- Ksar Ghilane -->
+        <div class="card">
+          <img
+            src="g.jpg"
+            alt="Ksar Ghilane"
+            class="card-img"
+            data-description="Ksar Ghilane, oasis magique au cœur du désert avec ses sources chaudes, ses dunes dorées et ses palmeraies : un véritable paradis pour les aventuriers."
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>♨️ Ksar Ghilane</h3>
+            <p>Source chaude en plein désert</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire de réservation -->
+      <div class="form-container">
+        <h2>Réservez votre circuit</h2>
+        <form id="circuitForm">
+          <input type="text" id="name" placeholder="Votre nom" required />
+
+          <input type="tel" id="phone" placeholder="Votre téléphone" required />
+          <select id="circuit" required>
+            <option value="">Choisir un circuit</option>
+            <option value="Douz">Douz</option>
+            <option value="Tataouine">Tataouine</option>
+            <option value="Ksar Ghilane">Ksar Ghilane</option>
+          </select>
+          <input
+            type="number"
+            id="people"
+            placeholder="Nombre de personnes"
+            min="1"
+            required
+          />
+          <textarea
+            id="message"
+            placeholder="Message supplémentaire (optionnel)"
+          ></textarea>
+          <button type="submit" class="btn">Envoyer via WhatsApp</button>
+        </form>
+      </div>
+
+      <center>
+        <button class="btn-back" onclick="goBack()">← Retour</button>
+      </center>
+
+      <!-- Instagram -->
+      <center>
+        <section class="social-media">
+          <a
+            href="https://www.instagram.com/locationdjerbaa/"
+            target="_blank"
+            class="instagram-link"
+          >
+            <i class="fab fa-instagram"></i> Suivez-nous sur Instagram
+          </a>
+        </section>
+      </center>
+    </section>
+
+    <footer>© 2026 – Djerba Elite Transfers</footer>
+
+    <a class="whatsapp-float" href="https://wa.me/21654055485" target="_blank">
+      WhatsApp
+    </a>
+
+    <script src="main.js"></script>
+  </body>
+</html>

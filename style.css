@@ -1,0 +1,616 @@
+:root {
+  --blue: #1f5fa8;
+  --blue-light: #2d8dd6;
+  --green: #3a7f4f;
+  --dark: #1c1c1c;
+  --bg: #f4f7fb;
+  --whatsapp: #25d366;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+nav {
+  background: linear-gradient(135deg, var(--blue), var(--blue-light));
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header {
+  background: linear-gradient(135deg, var(--blue), var(--blue-light));
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 70px 20px;
+}
+
+header img {
+  max-width: 260px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 38px;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Images des voitures modifiées */
+.card-img {
+  width: 100%;
+  height: 160px; /* taille réduite pour harmoniser */
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card-img:hover {
+  transform: scale(1.05);
+}
+
+.logo {
+  max-width: 220px;
+  margin-bottom: 20px;
+}
+
+.card-content {
+  padding: 25px;
+  text-align: center;
+}
+
+.card-content h3 {
+  color: var(--blue);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 28px;
+  background: var(--blue);
+  color: white;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--green);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--whatsapp);
+  color: white;
+  padding: 15px 22px;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+footer {
+  background: var(--blue);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea,
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.form-container button {
+  background: #25d366;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-container button:hover {
+  background: #1ebe5d;
+}
+
+.btn-back {
+  display: inline-block;
+  background: #004aad;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin: 20px 0;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-back:hover {
+  background: #003380;
+}
+
+.note {
+  text-align: center;
+  color: #e67e22;
+  font-weight: 600;
+  margin: 15px 0;
+  font-size: 0.95rem;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+.map-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.map-section iframe {
+  width: 100%;
+  max-width: 900px;
+  height: 350px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Sélecteur de langue */
+#language-selector {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  text-align: right;
+  padding: 10px 20px;
+  background-color: transparent;
+}
+
+#lang-select {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#lang-select:hover {
+  border-color: #888;
+}
+
+#lang-select:focus {
+  outline: none;
+  border-color: #555;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Bouton Instagram sur fond clair */
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #fff; /* fond blanc */
+  color: #e1306c; /* texte rose Instagram */
+  border: 1px solid #e1306c;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.instagram-link i {
+  font-size: 16px;
+}
+
+.instagram-link:hover {
+  background-color: #f9e6f0; /* léger rose clair */
+  color: #c13584;
+  border-color: #c13584;
+}
+/* Lightbox pour circuits */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.lightbox-content {
+  text-align: center;
+  max-width: 90%;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 70%;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+/* Description dans un cadre blanc */
+.lightbox p {
+  max-width: 100%;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.95
+  ); /* cadre blanc semi-transparent */
+  color: #333; /* texte sombre */
+  text-align: center;
+  margin-top: 15px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 1.1em;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+@keyframes swingLogo {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg); /* Tourne à droite */
+  }
+  50% {
+    transform: rotate(0deg); /* Reviens au centre */
+  }
+  75% {
+    transform: rotate(-15deg); /* Tourne à gauche */
+  }
+  100% {
+    transform: rotate(0deg); /* Reviens au centre */
+  }
+}
+
+.logo {
+  animation: swingLogo 3s ease-in-out infinite;
+}
+/*header blk nfasskha*/
+.hero-header {
+  position: relative;
+  height: 90vh;
+  background: url("djerba.jpeg") center/cover no-repeat; /* Image Djerba */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4); /* calque semi-transparent */
+  padding: 50px;
+  border-radius: 15px;
+  animation: fadeSlide 2s ease-out forwards;
+}
+
+.hero-overlay h1,
+.hero-overlay p {
+  color: #fff;
+  margin: 10px 0;
+  opacity: 0;
+  animation: fadeInUp 1s forwards;
+}
+
+.hero-overlay h1 {
+  animation-delay: 0.5s;
+  font-size: 3rem;
+}
+
+.hero-overlay p {
+  animation-delay: 1s;
+  font-size: 1.3rem;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  background: #25d366;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  animation: fadeInUp 1s forwards;
+  animation-delay: 1.5s;
+}
+
+/* Animations */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================
+   PAGE SERVICES
+========================= */
+
+/* Header spécifique Services */
+.services-header {
+  background: linear-gradient(135deg, var(--blue), var(--blue-light));
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.services-header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.services-header p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* Bloc service */
+.service-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 70px 0;
+  flex-wrap: wrap;
+}
+
+.service-section:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.service-text {
+  flex: 1;
+}
+
+.service-text h2 {
+  font-size: 32px;
+  color: var(--blue);
+  margin-bottom: 15px;
+}
+
+.service-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.service-text ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.service-text ul li {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* Bouton service */
+.service-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.service-btn:hover {
+  background: var(--green);
+  transform: translateY(-3px);
+}
+
+/* Image service */
+.service-image {
+  flex: 1;
+  text-align: center;
+}
+
+.service-image img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
+}
+
+.service-image img:hover {
+  transform: scale(1.04);
+}
+
+/* Séparateur élégant */
+.service-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--blue), transparent);
+  margin: 60px 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .service-section {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .service-text h2 {
+    font-size: 26px;
+  }
+}
+.service-img {
+  width: 100%;
+  max-width: 420px; /* limite la taille */
+  height: 260px; /* hauteur harmonisée */
+  object-fit: cover; /* pas de déformation */
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: block;
+  margin: 0 auto;
+}
+/*page services les bouton insta w whatsapp */
+.contact-footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #f8f8f8;
+  border-top: 1px solid #ddd;
+}
+
+.contact-footer h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-buttons .btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #fff;
+  transition: transform 0.2s;
+}
+
+.contact-buttons .btn:hover {
+  transform: scale(1.05);
+}
+
+/* WhatsApp */
+.contact-buttons .whatsapp {
+  background-color: #25d366;
+}
+
+/* Instagram */
+.contact-buttons .instagram {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+}
+.contact-buttons img {
+  width: 24px;
+  height: 24px;
+}

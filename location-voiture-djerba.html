@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Location Voiture Djerba | Djerba Elite Transfers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="transfert-djerba.html">Transfert Djerba</a>
+      <a href="circuits-sud-tunisie.html">Circuits Sud</a>
+      <a href="location-voiture-djerba.html" class="active">Location Voiture</a>
+      <a href="services.html">Services</a>
+    </nav>
+
+    <header>
+      <img src="logo.jpeg" alt="Djerba Elite Transfers" class="logo" />
+      <h1>Location de Voiture à Djerba</h1>
+      <p>En partenariat avec des agences locales</p>
+    </header>
+    <p class="note">
+      ⚠️ Découvre nos prix pour chaque service, contacte-nous sur WhatsApp
+    </p>
+
+    <section>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="h.jpg"
+            alt="Hyundai"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+
+          <div class="card-content">
+            <h3>🚗 Hyundai</h3>
+            <p>Citadines pour petits budgets</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="m.jpg"
+            alt="Mahindra"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🚗 Mahindra</h3>
+            <p>Citadines pour petits budgets</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="s.png"
+            alt="Familiale"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🚙 Familiale</h3>
+            <p>Idéal pour les familles</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="i20.webp"
+            alt="Hyundai i20"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🚗 Hyundai i20</h3>
+            <p>Moderne, économique et confortable</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="suz.jpg"
+            alt="Suzuki"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🚗 Suzuki</h3>
+            <p>Fiable et idéale pour la ville</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="c.jpg"
+            alt="Clio"
+            class="card-img"
+            onclick="openLightbox(this.src)"
+          />
+          <div class="card-content">
+            <h3>🏎️ Clio</h3>
+            <p>Confort et élégance</p>
+            <p><strong>Prix :</strong></p>
+          </div>
+        </div>
+      </div>
+      <center>
+        <section class="social-media">
+          <a
+            href="https://www.instagram.com/locationdjerbaa/"
+            target="_blank"
+            class="instagram-link"
+          >
+            <i class="fab fa-instagram"></i> Suivez-nous sur Instagram
+          </a>
+        </section>
+      </center>
+
+      <div class="form-container">
+        <h2>Réservez votre voiture</h2>
+        <form id="carForm">
+          <input type="text" id="name" placeholder="Votre nom" required />
+
+          <input type="tel" id="phone" placeholder="Votre téléphone" required />
+          <select id="car" required>
+            <option value="">Choisir une voiture</option>
+            <option value="Hyundai">Hyundai</option>
+            <option value="Familiale">Mahindra</option>
+            <option value="Hyundai i20">Familiale</option>
+            <option value="Suzuki">Hyundai i20</option>
+            <option value="Clio">Suzuki</option>
+            <option value="Mahindra">Clio</option>
+          </select>
+          <input
+            type="number"
+            id="days"
+            placeholder="Nombre de jours"
+            min="1"
+            required
+          />
+          <textarea
+            id="message"
+            placeholder="Message supplémentaire (optionnel)"
+          ></textarea>
+          <button type="submit" class="btn">Envoyer via WhatsApp</button>
+        </form>
+      </div>
+
+      <center>
+        <button class="btn-back" onclick="goBack()">← Retour</button>
+      </center>
+    </section>
+
+    <footer>© 2026 – Djerba Elite Transfers</footer>
+
+    <a class="whatsapp-float" href="https://wa.me/21654055485" target="_blank"
+      >WhatsApp</a
+    >
+
+    <script src="main.js"></script>
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <img id="lightbox-img" src="" alt="Image agrandie" />
+    </div>
+  </body>
+</html>

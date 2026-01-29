@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Djerba Elite Transfers – Transfert Privé</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --blue: #1f5fa8;
+        --blue-light: #2d8dd6;
+        --green: #3a7f4f;
+        --dark: #1c1c1c;
+        --bg: #f4f7fb;
+        --whatsapp: #25d366;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Poppins", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--dark);
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+      }
+      nav {
+        background: linear-gradient(135deg, var(--blue), var(--blue-light));
+        padding: 15px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      nav a {
+        color: white;
+        margin: 0 12px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+      section {
+        padding: 60px 20px;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      header {
+        background: linear-gradient(135deg, #1f5fa8, #2d8dd6);
+        color: rgb(240, 240, 242);
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .logo {
+        max-width: 220px;
+        margin-bottom: 20px;
+      }
+
+      header h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+
+      header p {
+        font-size: 18px;
+        opacity: 0.95;
+      }
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .service-box {
+        background: rgb(246, 239, 239);
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        transition: transform 0.3s;
+      }
+
+      .service-box:hover {
+        transform: translateY(-5px);
+      }
+
+      .service-box h3 {
+        color: #1f5fa8;
+        margin-bottom: 10px;
+      }
+
+      .reservation {
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 20px;
+        padding: 50px 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        max-width: 700px;
+        margin: 50px auto;
+        position: relative;
+        z-index: 10;
+      }
+
+      .reservation h2 {
+        text-align: center;
+        color: #1f5fa8;
+        margin-bottom: 40px;
+        font-size: 28px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 20px;
+      }
+
+      label {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      input,
+      select {
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        width: 100%;
+        box-sizing: border-box;
+        transition: all 0.3s;
+      }
+
+      input:focus,
+      select:focus {
+        border-color: #1f5fa8;
+        outline: none;
+        box-shadow: 0 0 8px rgba(31, 95, 168, 0.3);
+      }
+
+      button {
+        padding: 18px;
+        background-color: #1f5fa8;
+        color: white;
+        font-size: 20px;
+        font-weight: 600;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 50%;
+        margin: 20px auto 0 auto;
+        display: block;
+      }
+
+      button:hover {
+        background-color: #174d87;
+      }
+
+      footer {
+        background-color: #1f5fa8;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 60px;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25d366;
+        color: white;
+        padding: 14px 18px;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        transition: 0.3s;
+      }
+
+      .whatsapp-float:hover {
+        background-color: #1ebe57;
+        transform: scale(1.1);
+      }
+      .btn-back {
+        display: inline-block;
+        background: #32527d;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 50px;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: 300;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .btn-back:hover {
+        background: #003380;
+      }
+      .note {
+        text-align: center;
+        color: #e67e22;
+        font-weight: 600;
+        margin: 15px 0;
+        font-size: 0.95rem;
+      }
+      .flight-section {
+        background: #f5f9ff;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .flight-section ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .flight-section li {
+        font-size: 18px;
+        margin: 10px 0;
+      }
+
+      @media (max-width: 600px) {
+        .whatsapp-float {
+          bottom: 80px;
+        }
+      }
+      @keyframes swingLogo {
+        0% {
+          transform: rotate(0deg);
+        }
+        25% {
+          transform: rotate(15deg); /* Tourne à droite */
+        }
+        50% {
+          transform: rotate(0deg); /* Reviens au centre */
+        }
+        75% {
+          transform: rotate(-15deg); /* Tourne à gauche */
+        }
+        100% {
+          transform: rotate(0deg); /* Reviens au centre */
+        }
+      }
+
+      .logo {
+        animation: swingLogo 3s ease-in-out infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="transfert-djerba.html">Transfert Djerba</a>
+        <a href="circuits-sud-tunisie.html">Circuits Sud</a>
+        <a href="location-voiture-djerba.html" class="active"
+          >Location Voiture</a
+        >
+        <a href="services.html">Services</a>
+      </nav>
+      <img src="logo.jpeg" alt="Djerba Elite Transfers" class="logo" />
+      <h1>Djerba Elite Transfers</h1>
+      <p>Transferts confortables 24h/24h</p>
+    </header>
+    <p class="note">
+      ⚠️ Découvre nos prix pour chaque service, contacte-nous sur WhatsApp.
+    </p>
+
+    <section>
+      <h2 style="text-align: center; color: #3a7f4f">Nos Services</h2>
+      <br />
+      <div class="services">
+        <div class="service-box">
+          <h3>✈️ Aéroport → Hôtel</h3>
+          <p>Accueil à l’aéroport et transfert direct vers votre hôtel.</p>
+        </div>
+        <div class="service-box">
+          <h3>🏨 Hôtel → Aéroport</h3>
+          <p>Départ ponctuel pour attraper votre vol sans stress.</p>
+        </div>
+        <div class="service-box">
+          <h3>🚗Transfert privées</h3>
+          <p>Déplacements privés partout à Djerba.</p>
+        </div>
+        <div class="service-box">
+          <h3>⏰ Disponible 24h/24h</h3>
+          <p>Service fiable, rapide et professionnel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="reservation">
+        <h2>Réserver votre transfert</h2>
+        <form
+          onsubmit="
+            sendWhatsApp();
+            return false;
+          "
+        >
+          <div class="form-group">
+            <label for="nom">Nom et prénom</label>
+            <input type="text" id="nom" placeholder="Nom et prénom" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" placeholder="+216 XX XXX XXX" required />
+          </div>
+
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="heure">Heure</label>
+            <input type="time" id="heure" required />
+          </div>
+
+          <div class="form-group">
+            <label for="depart">Lieu de départ</label>
+            <input
+              type="text"
+              id="depart"
+              placeholder="Adresse ou hôtel"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="destination">Destination</label>
+            <input
+              type="text"
+              id="destination"
+              placeholder="Adresse ou hôtel"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="personnes">Nombre de personnes</label>
+            <select id="personnes" required>
+              <option value="">Sélectionnez</option>
+              <option value="1">1 personne</option>
+              <option value="2">2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4+">4 personnes ou plus</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="airline">Compagnie aérienne</label>
+            <input type="text" id="airline" placeholder="Ex: Tunisair" />
+          </div>
+
+          <div class="form-group">
+            <label for="flight">Numéro de vol</label>
+            <input type="text" id="flight" placeholder="Ex: TU123" />
+          </div>
+
+          <button type="submit">📲 Réserver via WhatsApp</button>
+        </form>
+        <center>
+          <a href="index.html" class="btn-back">← Retour à l’Accueil</a>
+        </center>
+      </div>
+      <section class="flight-section">
+        <h2>🕒 Suivi de votre vol</h2>
+        <p>
+          Nous suivons votre vol en temps réel. En cas de retard ou d’avance,
+          votre chauffeur ajuste automatiquement l’heure d’arrivée.
+        </p>
+
+        <ul>
+          <li>✔️ Aucun stress</li>
+          <li>✔️ Accueil à l’aéroport</li>
+          <li>✔️ Chauffeur toujours présent</li>
+        </ul>
+      </section>
+    </section>
+
+    <footer>© 2026 – Djerba Elite Transfert</footer>
+
+    <a class="whatsapp-float" href="#" onclick="sendWhatsApp()">WhatsApp</a>
+
+    <script>
+      function sendWhatsApp() {
+        var nom = document.getElementById("nom").value;
+        var tel = document.getElementById("tel").value;
+        var date = document.getElementById("date").value;
+        var heure = document.getElementById("heure").value;
+        var depart = document.getElementById("depart").value;
+        var destination = document.getElementById("destination").value;
+        var personnes = document.getElementById("personnes").value;
+        var airline = document.getElementById("airline").value;
+        var flight = document.getElementById("flight").value;
+
+        var message =
+          "Bonjour, je souhaite réserver un transfert.\n\n" +
+          "Nom : " +
+          nom +
+          "\n" +
+          "Téléphone : " +
+          tel +
+          "\n" +
+          "Date : " +
+          date +
+          "\n" +
+          "Heure : " +
+          heure +
+          "\n" +
+          "Départ : " +
+          depart +
+          "\n" +
+          "Destination : " +
+          destination +
+          "\n" +
+          "Nombre de personnes : " +
+          personnes +
+          "\n" +
+          "Compagnie aérienne : " +
+          airline +
+          "\n" +
+          "Numéro de vol : " +
+          flight;
+
+        var numeroWhatsApp = "21654055485";
+        function goBack() {
+          window.history.back();
+        }
+        window.open(
+          "https://wa.me/" +
+            numeroWhatsApp +
+            "?text=" +
+            encodeURIComponent(message),
+          "_blank",
+        );
+      }
+    </script>
+  </body>
+</html>
